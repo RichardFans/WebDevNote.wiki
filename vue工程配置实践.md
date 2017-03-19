@@ -11,3 +11,6 @@
 工程模板使用说明见：
 [http://vuejs-templates.github.io/webpack/](http://vuejs-templates.github.io/webpack/)
 
+FileWatcher for WebStorm:
+npm install --save-dev babel-cli
+
