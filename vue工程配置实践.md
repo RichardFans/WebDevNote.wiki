@@ -5,9 +5,9 @@
 
 2）创建工程：
 
-创建工程模板命令：
+    * 创建工程模板命令：
 `vue init <template-name> <project-name>`
-实际使用这个命令创建my-project工程：
+    * 实际使用这个命令创建my-project工程：
 `vue init webpack my-project`
 
     * 工程模板使用说明见：
