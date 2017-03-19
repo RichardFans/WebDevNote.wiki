@@ -14,3 +14,6 @@
 FileWatcher for WebStorm:
 npm install --save-dev babel-cli
 
+for Error: Couldn't find preset "es2015" relative to directory "src":
+npm install --save-dev  babel-preset-es2015
+
