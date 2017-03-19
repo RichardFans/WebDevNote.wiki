@@ -8,15 +8,15 @@
 创建工程模板命令：vue init <template-name> <project-name>
 实际使用这个命令创建my-project工程：vue init webpack my-project
 
-    *工程模板使用说明见：
-[http://vuejs-templates.github.io/webpack/](http://vuejs-templates.github.io/webpack/)
+    * 工程模板使用说明见：
+`[http://vuejs-templates.github.io/webpack/](http://vuejs-templates.github.io/webpack/)`
 
-    *FileWatcher for WebStorm:
-npm install --save-dev babel-cli
+    * FileWatcher for WebStorm:
+`npm install --save-dev babel-cli`
 
-   *for Error: Couldn't find preset "es2015" relative to directory "src":
-npm install --save-dev  babel-preset-es2015
+    * for Error: Couldn't find preset "es2015" relative to directory "src":
+`npm install --save-dev  babel-preset-es2015`
 
-   *vue-loader使用文档：
-http://vue-loader.vuejs.org/en/
+    * vue-loader使用文档：
+`http://vue-loader.vuejs.org/en/`
 
