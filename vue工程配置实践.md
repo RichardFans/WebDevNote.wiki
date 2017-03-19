@@ -1,7 +1,10 @@
-1.用vue-cli创建基础工程
+1. 用vue-cli创建基础工程
 地址：[https://github.com/vuejs/vue-cli](https://github.com/vuejs/vue-cli)
+
 1）安装命令：npm install -g vue-cli
+
 2）创建工程：
+
 用法：vue init <template-name> <project-name>
 实际使用这个命令创建my-project工程：vue init webpack my-project
 
