@@ -20,5 +20,5 @@
     * vue-loader使用文档：
 `http://vue-loader.vuejs.org/en/`
 
-    * WebStorm不检查分号：
+    * 设置WebStorm不检查分号：
 `http://stackoverflow.com/questions/31583771/how-to-disable-webstorm-semicolon-check-in-node-js`
