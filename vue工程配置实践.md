@@ -1,7 +1,7 @@
 1. 用vue-cli创建基础工程
 地址：[https://github.com/vuejs/vue-cli](https://github.com/vuejs/vue-cli)
 
-1）安装命令：npm install -g vue-cli
+1）安装命令：`npm install -g vue-cli`
 
 2）创建工程：
 
@@ -15,10 +15,10 @@
   [http://vuejs-templates.github.io/webpack/](http://vuejs-templates.github.io/webpack/)
 
   * FileWatcher for WebStorm:
-    npm install --save-dev babel-cli
+    `npm install --save-dev babel-cli`
 
   * for Error: Couldn't find preset "es2015" relative to directory "src":
-    npm install --save-dev  babel-preset-es2015
+    `npm install --save-dev  babel-preset-es2015`
 
   * vue-loader使用文档：
     http://vue-loader.vuejs.org/en/
