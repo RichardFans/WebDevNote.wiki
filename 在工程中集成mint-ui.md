@@ -1,0 +1,1 @@
+中文文档位置[http://mint-ui.github.io/docs/#!/zh-cn2](http://mint-ui.github.io/docs/#!/zh-cn2)
