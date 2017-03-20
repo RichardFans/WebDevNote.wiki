@@ -1,7 +1,7 @@
-## 用vue-cli创建基础工程
-地址：[https://github.com/vuejs/vue-cli](https://github.com/vuejs/vue-cli)
-
-1. 安装命令：`npm install -g vue-cli`
+1. 安装vue-cli命令：
+   npm install -g vue-cli
+  * vue-cli仓库地址
+  [https://github.com/vuejs/vue-cli](https://github.com/vuejs/vue-cli)
 
 2. 创建工程：
 
