@@ -26,7 +26,7 @@
   * 设置WebStorm不检查分号(vue js代码风格是不用分号)：
     http://stackoverflow.com/questions/31583771/how-to-disable-webstorm-semicolon-check-in-node-js
 
-3. 测试
+3. 测试：
   * 工程中的karma配置：
   [http://vuejs-templates.github.io/webpack/unit.html](http://vuejs-templates.github.io/webpack/unit.html)
   * vue2.0单元测试代码编写：
