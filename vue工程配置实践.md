@@ -34,4 +34,9 @@
 4. 测试原理相关文章：
   * [对更多的「端到端测试」说不 | Google Testing Blog](http://article.yeeyan.org/view/66324/453360)
   * [Testing with Mocks](http://vue-loader.vuejs.org/en/workflow/testing-with-mocks.html)
+5. 开发时API代理设置
+  [http://vuejs-templates.github.io/webpack/proxy.html](http://vuejs-templates.github.io/webpack/proxy.html)
+6. 部署时与后端集成
+  [http://vuejs-templates.github.io/webpack/backend.html](http://vuejs-templates.github.io/webpack/backend.html)
+
  
