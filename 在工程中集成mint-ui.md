@@ -3,7 +3,7 @@ mint是一个基于vue2的ui库
   1. 安装mint到工程：
   `npm i mint-ui -S`
   2. 在main.js中导入mint ui的style:
-
+  ```es6
     import Vue from 'vue'
     import 'mint-ui/lib/style.css'
     import App from './App.vue'
@@ -12,6 +12,7 @@ mint是一个基于vue2的ui库
       components: { App }，
       ...
     })
+  ```
 
   3. 在需要使用mint组件的地方导入相应组件：
  ```es6
