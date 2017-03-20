@@ -13,7 +13,7 @@
     })
 
   3. 在需要使用mint组件的地方导入相应组件：
-
+   ```
    <script>
     import {Toast} from 'mint-ui'
     
@@ -38,3 +38,4 @@
       }
     }
     </script>
+   ```
