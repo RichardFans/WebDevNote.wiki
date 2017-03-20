@@ -33,4 +33,5 @@
   [https://vuejs.org/v2/guide/unit-testing.html](https://vuejs.org/v2/guide/unit-testing.html#Simple-Assertions)
 4. 测试原理相关文章：
   * [对更多的「端到端测试」说不 | Google Testing Blog](http://article.yeeyan.org/view/66324/453360)
+  * [Testing with Mocks](http://vue-loader.vuejs.org/en/workflow/testing-with-mocks.html)
  
