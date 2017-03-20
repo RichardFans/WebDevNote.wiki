@@ -1,9 +1,9 @@
-1. 用vue-cli创建基础工程
+## 用vue-cli创建基础工程
 地址：[https://github.com/vuejs/vue-cli](https://github.com/vuejs/vue-cli)
 
-1）安装命令：`npm install -g vue-cli`
+1. 安装命令：`npm install -g vue-cli`
 
-2）创建工程：
+2. 创建工程：
 
   * 创建工程模板命令：
     `vue init <template-name> <project-name>`
@@ -25,3 +25,9 @@
 
   * 设置WebStorm不检查分号(vue js代码风格是不用分号)：
     http://stackoverflow.com/questions/31583771/how-to-disable-webstorm-semicolon-check-in-node-js
+
+3. 测试
+  * 工程中的karma配置：
+  [http://vuejs-templates.github.io/webpack/unit.html](http://vuejs-templates.github.io/webpack/unit.html)
+  * vue2.0单元测试代码编写：
+  [https://vuejs.org/v2/guide/unit-testing.html#Simple-Assertions](https://vuejs.org/v2/guide/unit-testing.html#Simple-Assertions)
