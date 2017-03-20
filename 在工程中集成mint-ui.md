@@ -1,3 +1,4 @@
+mint是一个基于vue2的ui库
 中文文档位置[http://mint-ui.github.io/docs/#!/zh-cn2](http://mint-ui.github.io/docs/#!/zh-cn2),下面是实践过程：
   1. 安装mint到工程：
   `npm i mint-ui -S`
@@ -13,7 +14,7 @@
     })
 
   3. 在需要使用mint组件的地方导入相应组件：
-   ```
+   ```es6
    <script>
     import {Toast} from 'mint-ui'
     
