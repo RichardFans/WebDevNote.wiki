@@ -32,5 +32,5 @@
   * vue2.0单元测试代码编写：
   [https://vuejs.org/v2/guide/unit-testing.html#Simple-Assertions](https://vuejs.org/v2/guide/unit-testing.html#Simple-Assertions)
   * 测试原理相关文章：
-  [对更多的「端到端测试」说不 | Google Testing Blog](http://article.yeeyan.org/view/66324/453360)
+  + [对更多的「端到端测试」说不 | Google Testing Blog](http://article.yeeyan.org/view/66324/453360)
  
