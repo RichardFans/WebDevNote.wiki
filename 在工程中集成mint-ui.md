@@ -2,6 +2,7 @@
   1. 安装mint到工程：
   `npm i mint-ui -S`
   2. 在main.js中导入mint ui的style:
+
     import Vue from 'vue'
     import 'mint-ui/lib/style.css'
     import App from './App.vue'
