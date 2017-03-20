@@ -17,7 +17,7 @@ mint是一个基于vue2的ui库
   3. 在需要使用mint组件的地方导入相应组件：
  ```es6
    <script>
-**    import {Toast} from 'mint-ui'**
+    import {Toast} from 'mint-ui'  <---here
     
     export default {
       name: 'app',
