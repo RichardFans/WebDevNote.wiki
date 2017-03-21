@@ -40,7 +40,7 @@
   [http://vuejs-templates.github.io/webpack/backend.html](http://vuejs-templates.github.io/webpack/backend.html)
 
 
-```
+```c
 #include <stdio.h>
 
 int main()
