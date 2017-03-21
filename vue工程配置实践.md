@@ -40,6 +40,7 @@
   [http://vuejs-templates.github.io/webpack/backend.html](http://vuejs-templates.github.io/webpack/backend.html)
 
 
+```
 #include <stdio.h>
 
 int main()
@@ -47,5 +48,5 @@ int main()
 
   return 0;
 }
-
+```
  
