@@ -38,15 +38,3 @@
   [http://vuejs-templates.github.io/webpack/proxy.html](http://vuejs-templates.github.io/webpack/proxy.html)
 6. 部署时与后端集成
   [http://vuejs-templates.github.io/webpack/backend.html](http://vuejs-templates.github.io/webpack/backend.html)
-
-
-```c
-#include <stdio.h>
-
-int main()
-{
-
-  return 0;
-}
-```
- 
