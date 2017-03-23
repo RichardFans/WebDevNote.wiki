@@ -2,11 +2,7 @@
   **注意** :vue-loader 2017-03-22号发布了11.2.0版导致:
   `Syntax Error: Unexpected token {`
   [https://github.com/vuejs-templates/webpack/issues/619](https://github.com/vuejs-templates/webpack/issues/619)
-通过安装并使用node v6.10.1可以解决!(好吧,咱们现在就用v6.10.1)
-```
-  nvm install v6.10.1
-  nvm use v6.10.1
-```
+通过安装并使用node v6.10.1可以解决!(好吧,咱们现在就用v6.10.1):`nvm install v6.10.1`
 
 1. 安装vue-cli命令：
    npm install -g vue-cli
