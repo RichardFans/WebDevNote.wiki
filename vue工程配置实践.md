@@ -26,7 +26,7 @@
   * 设置WebStorm不检查分号(vue js代码风格是不用分号)：
     http://stackoverflow.com/questions/31583771/how-to-disable-webstorm-semicolon-check-in-node-js
 
-  **注意**:vue-loader 2017-03-22号发布了11.2.0版导致:
+  **注意** :vue-loader 2017-03-22号发布了11.2.0版导致:
   `Syntax Error: Unexpected token {`
   [https://github.com/vuejs-templates/webpack/issues/619](https://github.com/vuejs-templates/webpack/issues/619)
 通过安装并使用node v6.10.1可以解决!
