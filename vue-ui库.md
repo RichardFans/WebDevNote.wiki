@@ -1,9 +1,9 @@
 ## VUX
   * 移动端开发推荐使用，微信公众号、小程序首推
-  * 仓库地址：(https://github.com/airyland/vux)[https://github.com/airyland/vux]
+  * 仓库地址：https://github.com/airyland/vux
 ## mint-ui
   * 移动端开发推荐使用
-  * 仓库地址：(https://github.com/ElemeFE/mint-ui)[https://github.com/ElemeFE/mint-ui]
+  * 仓库地址：https://github.com/ElemeFE/mint-ui
 ## element
   * PC端开发推荐使用
-  * 仓库地址：(https://github.com/ElemeFE/element)[https://github.com/ElemeFE/element]
+  * 仓库地址：https://github.com/ElemeFE/element
