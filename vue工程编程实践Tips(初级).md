@@ -7,3 +7,7 @@ npm install font-awesome --save
 ```
 import 'font-awesome/css/font-awesome.css'
 ```
+3. 在html/template中正常使用:
+```
+<i class="fa fa-user"></i>
+```
