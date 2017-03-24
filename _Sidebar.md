@@ -3,5 +3,4 @@
 3. [vue工程配置实践](https://github.com/RichardFans/WebDevNote/wiki/vue%E5%B7%A5%E7%A8%8B%E9%85%8D%E7%BD%AE%E5%AE%9E%E8%B7%B5)
 4. [vue ui库](https://github.com/RichardFans/WebDevNote/wiki/vue-ui%E5%BA%93)
 5. [关于vuex](https://github.com/RichardFans/WebDevNote/wiki/%E5%85%B3%E4%BA%8Evuex)
-6. [vue ui库](https://github.com/RichardFans/WebDevNote/wiki/vue-ui%E5%BA%93)
-7. [vue工程编程实践Tips(初级)](https://github.com/RichardFans/WebDevNote/wiki/vue%E5%B7%A5%E7%A8%8B%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5Tips(%E5%88%9D%E7%BA%A7))
+6. [vue工程编程实践Tips(初级)](https://github.com/RichardFans/WebDevNote/wiki/vue%E5%B7%A5%E7%A8%8B%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5Tips(%E5%88%9D%E7%BA%A7))
