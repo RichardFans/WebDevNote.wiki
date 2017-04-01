@@ -14,7 +14,7 @@ sudo apt-get purge php5-common -y
 ```
 apt-get install php
 ```
-4. 安装必要php插件
+4. 安装必要的php扩展
 ```
-apt-get install php-mysql php-mbstring php-mcrypt
+apt-get install php-mysql php-mbstring php-mcrypt php-gd php-curl libapache2-mod-php php-cli
 ```
