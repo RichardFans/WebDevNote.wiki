@@ -10,7 +10,11 @@ sudo apt-get remove php5-common -y
 // Or directly purge it including configuration files:
 sudo apt-get purge php5-common -y
 ```
-3. 安装php7
+3. 安装php7(下面的命令会安装最新版本,目前是7.1)
 ```
 apt-get install php
+```
+4. 安装必要php插件
+```
+apt-get install php-mysql php-mbstring php-mcrypt
 ```
