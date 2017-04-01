@@ -20,7 +20,7 @@ apt-get install php
 ```
 4. 安装必要的php扩展
 ```
-apt-get install php-mysql php-mbstring php-mcrypt php-gd php-curl libapache2-mod-php php-cli
+apt-get install php-mysql php-mbstring php-mcrypt php-gd php-curl libapache2-mod-php php-cli php-xdebug
 ```
 5. 禁用event 模块，启用 prefork 模块
 (Apache默认的 multi-processing 模块( MPM ) 是一个event 模块, 但是 php默认是使用 prefork 模块)
@@ -33,6 +33,18 @@ sudo a2enmod mpm_prefork
 ```
 a2dismod php5
 a2enmod php7.1
+```
+
+7. 配置xdebug,配置文件`/etc/php/7.1/apache2/conf.d/20-xdebug.ini`:
+```
+zend_extension=xdebug.so
+
+xdebug.remote_host = 127.0.0.1
+xdebug.remote_enable = 1
+xdebug.remote_port = 9000
+xdebug.remote_handler = dbgp
+xdebug.remote_mod = req
+xdebug.max_nesting_level = 200
 ```
 
 补充说明: 解决service apache2 restart报的ServerName错误.编辑apache主配置文件`/etc/apache2/apache2.conf`,添加一行`ServerName localhost`
