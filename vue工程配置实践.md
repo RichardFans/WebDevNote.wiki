@@ -19,7 +19,11 @@ nvm use v6.10.1
     `vue init <template-name> <project-name>`
 
   * 实际使用这个命令创建my-project工程：
-    `vue init webpack my-project`
+```
+vue init webpack my-project
+cd my-project
+npm install --registry=https://registry.npm.taobao.org
+```
 
   * 工程模板使用说明见：
   [http://vuejs-templates.github.io/webpack/](http://vuejs-templates.github.io/webpack/)
