@@ -47,9 +47,9 @@ xdebug.remote_mod = req
 xdebug.max_nesting_level = 200
 ```
 
-### 补充说明1: 解决service apache2 restart报的ServerName错误.编辑apache主配置文件`/etc/apache2/apache2.conf`,添加一行`ServerName localhost`
+##### 补充说明1: 解决service apache2 restart报的ServerName错误.编辑apache主配置文件`/etc/apache2/apache2.conf`,添加一行`ServerName localhost`
 
-### 补充说明2:安装php7.1后,原来的phpmyadmin将不能用,需要安装新版,参考步骤如下:
+##### 补充说明2:安装php7.1后,原来的phpmyadmin将不能用,需要安装新版,参考步骤如下:
 1. `cd /usr/share`
 2. 下载最新版,目前是4.7.0,
 ```
