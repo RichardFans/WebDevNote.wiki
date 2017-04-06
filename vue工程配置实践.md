@@ -22,7 +22,7 @@ nvm use v6.10.1
 ```
 vue init webpack my-project
 cd my-project
-npm install --registry=https://registry.npm.taobao.org (或用cnpm装)
+npm install --registry=https://registry.npm.taobao.org (vux插件说直接用cnpm会有问题)
 ```
 
   * 工程模板使用说明见：
