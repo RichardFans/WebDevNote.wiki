@@ -90,7 +90,7 @@ a2enmod actions fastcgi alias mpm_worker
 a2ensite home # 或其他站点
 ```
 
-8.最后一步,重启apache2:
+8. 最后一步,重启apache2:
 ```
 service apache2 restart
 ```
