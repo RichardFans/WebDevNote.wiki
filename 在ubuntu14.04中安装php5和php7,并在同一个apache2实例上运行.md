@@ -47,7 +47,7 @@ PHP_CGI=/usr/bin/php-cgi7.1
 exec $PHP_CGI
 ```
 5. 编辑fastcgi配置文件(`/etc/apache2/mods-available/fastcgi.conf`)如下:
-```apache2
+```xml
 ScriptAlias /cgi-bin-php/ /var/www/cgi-bin/
 <IfModule mod_fastcgi.c>
   AddHandler fastcgi-script .fcgi
