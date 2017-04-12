@@ -20,7 +20,7 @@ mkdir /var/www/cgi-bin
 vim /var/www/cgi-bin/php5.fcgi # 编辑内容在下面
 vim /var/www/cgi-bin/php71.fcgi # 编辑内容在下面
 chown www-data:www-data -R /var/www/cgi-bin
-chmod +x /var/www/cbi-bin/php* # 赋予两个脚本可执行权限
+chmod +x /var/www/cgi-bin/php* # 赋予两个脚本可执行权限
 ```
   * php5.fcgi的内容:
 ```shell
