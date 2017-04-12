@@ -1,6 +1,6 @@
-  过去在服务器中跑laravel 5.1时,php用的5.59,mysql driver返回的全是字符串,现在要在同一个服务器上跑laravel 5.4+ php7.1的项目,php 7.1 的mysql driver只支持以对应数据类型返回,这就造成和原有工程的冲突,要修改原5.1的工程已不可能(工作量太大),只能想办法在服务器上跑两个php的版本(multi php version in apache2).
+#### 过去在服务器中跑laravel 5.1时,php用的5.59,mysql driver返回的全是字符串,现在要在同一个服务器上跑laravel 5.4+ php7.1的项目,php 7.1 的mysql driver只支持以对应数据类型返回,这就造成和原有工程的冲突,要修改原5.1的工程已不可能(工作量太大),只能想办法在服务器上跑两个php的版本(multi php version in apache2).
 
-  接[上一节](https://github.com/RichardFans/WebDevNote/wiki/%E5%9C%A8ubuntu14.04%E4%B8%AD%E5%B0%86php5.59%E5%8D%87%E7%BA%A7%E8%87%B37.1).在[上一节](https://github.com/RichardFans/WebDevNote/wiki/%E5%9C%A8ubuntu14.04%E4%B8%AD%E5%B0%86php5.59%E5%8D%87%E7%BA%A7%E8%87%B37.1)中已经完成了在ubuntu 安装php7.1的工作,并且还删除了php5,这一节就从重新安装php5开始吧
+#### 接[上一节](https://github.com/RichardFans/WebDevNote/wiki/%E5%9C%A8ubuntu14.04%E4%B8%AD%E5%B0%86php5.59%E5%8D%87%E7%BA%A7%E8%87%B37.1).在[上一节](https://github.com/RichardFans/WebDevNote/wiki/%E5%9C%A8ubuntu14.04%E4%B8%AD%E5%B0%86php5.59%E5%8D%87%E7%BA%A7%E8%87%B37.1)中已经完成了在ubuntu 安装php7.1的工作,并且还删除了php5,这一节就从重新安装php5开始吧
   
 1. 重新安装php5:
 ```shell
