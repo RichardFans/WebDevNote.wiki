@@ -57,3 +57,40 @@ ScriptAlias /cgi-bin-php/ /var/www/cgi-bin/
   FastCgiServer /var/www/cgi-bin/php71.fcgi
 </IfModule>
 ```
+6. 编辑apache2中Virtual Host,示例如下(`vim /etc/apache2/sites-available/home.conf`):
+
+```xml
+<VirtualHost *:80>
+	DocumentRoot /var/www/html/cbfy_home/public
+    ServerName home.cbfy.cn
+
+    <Directory "/var/www/html/cbfy_home/public">
+        Options Indexes FollowSymLinks 
+        AllowOverride All
+        Require all granted
+        AddHandler php-cgi .php
+        Action php-cgi /cgi-bin-php/php5.fcgi
+        <FilesMatch "\.php$">
+            SetHandler php-cgi
+        </FilesMatch>
+    </Directory>
+
+	ErrorLog ${APACHE_LOG_DIR}/error.cbfy_home.log
+	CustomLog ${APACHE_LOG_DIR}/access.cbfy_home.log combined
+
+</VirtualHost>
+```
+
+#### 说明: 修改`Action php-cgi /cgi-bin-php/php5.fcgi`中`php5.fcgi`为`php71.fcgi`即可改变上述站点配置php7.1为解释器.
+
+7. 关闭apache2不需要的模块,开启fastcgi等新配置的模块,并将相应站点开启:
+```shell
+a2dismod php5 php7.1 mpm_prefork
+a2enmod actions fastcgi alias mpm_worker
+a2ensite home # 或其他站点
+```
+
+8.最后一步,重启apache2:
+```
+service apache2 restart
+```
