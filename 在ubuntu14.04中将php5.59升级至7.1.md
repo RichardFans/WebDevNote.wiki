@@ -20,7 +20,7 @@ apt-get install php
 ```
 4. 安装必要的php扩展
 ```
-apt-get install php-mysql php-mbstring php-mcrypt php-gd php-curl libapache2-mod-php php-cli php-xdebug php-zip
+apt-get install php-xml php7.1-dom php-mysql php-mbstring php-mcrypt php-gd php-curl libapache2-mod-php php-cli php-xdebug php-zip
 ```
 5. 禁用event 模块，启用 prefork 模块
 (Apache默认的 multi-processing 模块( MPM ) 是一个event 模块, 但是 php默认是使用 prefork 模块)
