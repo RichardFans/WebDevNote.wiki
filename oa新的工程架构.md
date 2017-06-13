@@ -26,6 +26,9 @@ clients目录下的main中存放的是oa前端代码,也是目前最新的工程
   
   * mod: 系统模块
   
+建议gulp版本:6
+
+
 ### 如何让main工程能够正常调试?
 新的前端框架支持热加载调试,但还是需要对源码做一定的调整,不过大家不用担心,你只需要
 做最小限度的调整即可.方法如下:
@@ -47,4 +50,19 @@ clients目录下的main中存放的是oa前端代码,也是目前最新的工程
 
 说明:如果你暂不调试某个模块,可以保留原来的写法,只是调试会用不起, 不会影响发布!
 
+### QA
+1. Q:调试时,我发现某些html模板加载不了,在控制台有如下打印信息:
+```
+Template for directive 'xxx' must have exactly one root element.
+```
+请问我该怎么办?
 
+A: 可以看看这段对话:
+[gitter](https://gitter.im/tfoxy/bs-injular)
+出现这个问题的原因是热加载插件bs-injular会在html模板外面裹上两句话,但如果
+directive设置了replace:true,就会导致template没有唯一跟元素,从而使得directive
+编译失败.
+解决办法分两种情况:
+  * 针对自定义的directive: 将`replace: true`去掉.
+  * 针对第三方插件: 可以排除对相应模板的热加载, 方法是让模板名称以`_`开头.
+  例如将`templates/dp_no_clear_btn.html`改为`templates/dp_no_clear_btn.html`
